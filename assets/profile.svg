@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="724" height="583" viewBox="0 0 724 583" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Terminal — cat profile.md</title>
+  <desc id="desc">Full-stack development · I build React apps in TypeScript with backend services in Node.js and Python. My interfaces support Hebrew (RTL), touchscreens, keyboards and TV remotes.
+Video &amp; audio · My HLS players adjust video quality and recover from stream interruptions. Audio tracks stay in sync, with separate controls for each track.
+Automation &amp; data processing · I build bots to manage requests and approvals. I also collect data from websites and process JSON and XML.
+Testing &amp; releases · I use MSTest and NUnit for C# unit tests, Playwright for browser tests and GitHub Actions to verify Windows releases.</desc>
+  <style>
+    text { font: 18.5px 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; fill: #252b33 }
+    .caption { font: 600 15px -apple-system, 'Segoe UI', Arial, sans-serif; fill: #4e5660 }
+    .head text, .prompt { fill: #007454; font-weight: 700 }
+    .tech { fill: #115fc0 }
+    .caret { opacity: 0; fill: #303840 }
+    @keyframes show { from, to { opacity: 1 } }
+    @keyframes follow {
+      from { transform: translateX(0); opacity: 1 }
+      to { transform: translateX(var(--end)); opacity: 1 }
+    }
+    @keyframes finish { from { opacity: 0 } to { opacity: 1 } }
+    @keyframes blink { 0%, 49% { opacity: 1 } 50%, 99% { opacity: 0 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .typing { animation: follow var(--time) steps(var(--count), end) var(--start) 1 backwards }
+      .caret { animation: show var(--time) linear var(--start) 1 }
+      .end { animation: finish 90ms ease-out 11369ms 1 both }
+      .cursor { animation: blink 850ms steps(1) 11369ms 2 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bar" x2="0" y2="1">
+      <stop stop-color="#fcfcfd"/>
+      <stop offset="1" stop-color="#f3f4f6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="722" height="581" rx="14" fill="#fff"/>
+  <path d="M1 46V15Q1 1 15 1H709Q723 1 723 15V46Z" fill="url(#bar)"/>
+  <path d="M1 46H723" stroke="#dde1e6"/>
+  <rect x="1" y="1" width="722" height="581" rx="14" stroke="#d5d9df" stroke-width="1.3" fill="none"/>
+  <g>
+    <circle cx="28" cy="24" r="6.2" fill="#ff5f57" stroke="#ec4940" stroke-width=".55"/>
+    <circle cx="49" cy="24" r="6.2" fill="#ffbd2e" stroke="#e9a11c" stroke-width=".55"/>
+    <circle cx="70" cy="24" r="6.2" fill="#28c840" stroke="#1ba534" stroke-width=".55"/>
+    <g transform="translate(319 16) scale(1)">
+      <rect width="18" height="16" rx="3" fill="#434a53"/>
+      <path d="M4 4.5L7.5 8 4 11.5M9.5 11.5H14" stroke="white" stroke-width="1.45" fill="none"/>
+    </g>
+    <text class="caption" text-anchor="middle" x="373" y="29">Terminal</text>
+  </g>
+  <clipPath id="paper"><rect x="3" y="47" width="718" height="525"/></clipPath>
+  <g clip-path="url(#paper)">
+  <text class="prompt" x="29" y="84">$</text>
+  <g class="cmd" transform="translate(50.8 84)" style="--start:145ms;--time:714ms;--count:14;--end:152.6px">
+    <text textLength="152.6" lengthAdjust="spacingAndGlyphs">cat <tspan class="tech">profile.md</tspan></text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="head" transform="translate(29 127)" style="--start:1039ms;--time:480ms;--count:24;--end:261.6px">
+    <text textLength="261.6" lengthAdjust="spacingAndGlyphs"># Full-stack development</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="body" transform="translate(29 155)" style="--start:1579ms;--time:855ms;--count:57;--end:621.3px">
+    <text textLength="621.3" lengthAdjust="spacingAndGlyphs">I build <tspan class="tech">React</tspan> apps in <tspan class="tech">TypeScript</tspan> with backend services in</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="body" transform="translate(29 180)" style="--start:2444ms;--time:825ms;--count:55;--end:599.5px">
+    <text textLength="599.5" lengthAdjust="spacingAndGlyphs"><tspan class="tech">Node.js</tspan> and <tspan class="tech">Python</tspan>. My interfaces support Hebrew (RTL),</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="body" transform="translate(29 205)" style="--start:3279ms;--time:585ms;--count:39;--end:425.1px">
+    <text textLength="425.1" lengthAdjust="spacingAndGlyphs">touchscreens, keyboards and TV remotes.</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="head" transform="translate(29 248)" style="--start:4014ms;--time:300ms;--count:15;--end:163.5px">
+    <text textLength="163.5" lengthAdjust="spacingAndGlyphs"># Video &amp; audio</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="body" transform="translate(29 276)" style="--start:4374ms;--time:885ms;--count:59;--end:643.1px">
+    <text textLength="643.1" lengthAdjust="spacingAndGlyphs">My <tspan class="tech">HLS</tspan> players adjust video quality and recover from stream</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="body" transform="translate(29 301)" style="--start:5269ms;--time:825ms;--count:55;--end:599.5px">
+    <text textLength="599.5" lengthAdjust="spacingAndGlyphs">interruptions. Audio tracks stay in sync, with separate</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="body" transform="translate(29 326)" style="--start:6104ms;--time:360ms;--count:24;--end:261.6px">
+    <text textLength="261.6" lengthAdjust="spacingAndGlyphs">controls for each track.</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="head" transform="translate(29 369)" style="--start:6614ms;--time:600ms;--count:30;--end:327px">
+    <text textLength="327" lengthAdjust="spacingAndGlyphs"># Automation &amp; data processing</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="body" transform="translate(29 397)" style="--start:7274ms;--time:795ms;--count:53;--end:577.7px">
+    <text textLength="577.7" lengthAdjust="spacingAndGlyphs">I build bots to manage requests and approvals. I also</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="body" transform="translate(29 422)" style="--start:8079ms;--time:780ms;--count:52;--end:566.8px">
+    <text textLength="566.8" lengthAdjust="spacingAndGlyphs">collect data from websites and process <tspan class="tech">JSON</tspan> and <tspan class="tech">XML</tspan>.</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="head" transform="translate(29 465)" style="--start:9009ms;--time:400ms;--count:20;--end:218px">
+    <text textLength="218" lengthAdjust="spacingAndGlyphs"># Testing &amp; releases</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="body" transform="translate(29 493)" style="--start:9469ms;--time:840ms;--count:56;--end:610.4px">
+    <text textLength="610.4" lengthAdjust="spacingAndGlyphs">I use <tspan class="tech">MSTest</tspan> and <tspan class="tech">NUnit</tspan> for <tspan class="tech">C#</tspan> unit tests, <tspan class="tech">Playwright</tspan> for</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  <g class="body" transform="translate(29 518)" style="--start:10319ms;--time:900ms;--count:60;--end:654px">
+    <text textLength="654" lengthAdjust="spacingAndGlyphs">browser tests and <tspan class="tech">GitHub Actions</tspan> to verify Windows releases.</text>
+    <g class="typing" opacity="0">
+      <rect y="-20" width="724" height="25" fill="white"/>
+      <rect class="caret" y="-14.5" width="9.9" height="18.5" rx="1"/>
+    </g>
+  </g>
+  </g>
+  <g class="end" transform="translate(29 555)">
+    <text class="prompt">$</text>
+    <rect class="cursor" x="21.8" y="-14.5" width="9.9" height="18.5" rx="1" fill="#39414b"/>
+  </g>
+</svg>

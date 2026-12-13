@@ -1,46 +1,51 @@
-![מסוף רטרו שמציג כלי פיתוח לממשקי Web, מדיה, אוטומציה ובדיקות](assets/terminal.svg)
+<p align="right">
+  <a href="https://github.com/BENJAMIN-1-WS/BENJAMIN-1-WS/blob/main/README.he.md#hebrew"><img src="assets/hebrew.svg" alt="עברית" width="100" height="34"></a>
+</p>
 
-<div dir="rtl">
+<picture>
+  <source media="(max-width: 575px)" srcset="assets/profile-mobile.svg">
+  <img src="assets/profile.svg" width="100%" alt="Terminal showing my work in web development, media, automation and testing. A text version follows.">
+</picture>
 
-<p dir="rtl"><strong>פיתוח Full Stack</strong> · בניית ממשקים ב־React וב־TypeScript ושירותי צד שרת ב־Node.js וב־Python. התאמת הממשק לעברית, למסכי מגע, למקלדת ולשלט.</p>
+<details>
+<summary><strong>Read as plain text</strong></summary>
 
-<p dir="rtl"><strong>וידאו ואודיו</strong> · פיתוח נגנים לשידורי HLS, בחירת איכות והתאוששות מהפרעות בשידור. עבודה עם ערוצי שמע מסונכרנים ושליטה נפרדת בכל ערוץ.</p>
+**Full-stack development** · I build React apps in TypeScript with backend services in Node.js and Python. My interfaces support Hebrew (RTL), touchscreens, keyboards and TV remotes.
 
-<p dir="rtl"><strong>אוטומציה ועיבוד נתונים</strong> · בניית בוטים לניהול בקשות ואישורים, איסוף מידע מאתרי אינטרנט ועיבוד נתונים בפורמטים JSON ו־XML.</p>
+**Video & audio** · My HLS players adjust video quality and recover from stream interruptions. Audio tracks stay in sync, with separate controls for each track.
 
-<p dir="rtl"><strong>בדיקות והפצה</strong> · כתיבת בדיקות יחידה ב־C#&lrm; עם MSTest ו־NUnit, בדיקות דפדפן עם Playwright ובדיקת גרסאות Windows באמצעות GitHub Actions.</p>
+**Automation & data processing** · I build bots to manage requests and approvals. I also collect data from websites and process JSON and XML.
 
-<details dir="rtl">
-<summary><strong>דוגמאות מהפיתוח וכלים נוספים</strong></summary>
-
-<h3 dir="rtl">איך שומרים על ניווט מהיר עם שלט?</h3>
-
-<p dir="rtl">טעינת שידור יכולה להימשך כמה שניות. הסימון על המסך עובר לערוץ שנבחר כבר בלחיצה הראשונה, וכפתורי הניווט נשארים במקום גם כשאורך הכותרת משתנה. בדיקת Playwright מודדת את הזמן מהלחיצה ועד למעבר המיקוד לכרטיס הבא.</p>
-
-<h3 dir="rtl">מתי כדאי לעבור למקור גיבוי?</h3>
-
-<p dir="rtl">הנגן נותן עדיפות למקור שמציע את הרזולוציה הגבוהה ביותר. בהפרעה קצרה הוא נותן לשידור הזדמנות להתאושש לפני המעבר לגיבוי. אם הצופה כבר עבר לערוץ אחר, הנגן מבטל את הבקשות הקודמות כדי לפנות רוחב פס.</p>
-
-<h3 dir="rtl">איך משתלבים כלי AI בפיתוח?</h3>
-
-<p dir="rtl">כלי AI מסייעים בניתוח קוד, בהשוואת פתרונות ובכתיבת בדיקות. למשל, כשמעבר בין כרטיסים מרגיש איטי, אפשר להיעזר בהם כדי לזהות פעולות מיותרות ואז למדוד את זמן התגובה לפני השינוי ואחריו.</p>
-
-<h3 dir="rtl">מה בודקים לפני הפצה?</h3>
-
-<ul dir="rtl">
-<li><strong>כללים עסקיים</strong> · למשל, בדיקה שמי שביצע הזמנה ומנהל המערכת יכולים לבטל אותה, ושמשתמש אחר מקבל סירוב.</li>
-<li><strong>ממשק</strong> · מעבר בין כרטיסים במקלדת, מיקום המיקוד והתאמת התצוגה לגדלים שונים של מסכים.</li>
-<li><strong>גרסת Windows</strong> · אימות נתונים, אריזת האפליקציה באמצעות PowerShell ובדיקת הפעלה של קובץ ה־EXE שנוצר.</li>
-</ul>
-
-<h3 dir="rtl">שפות, כלים וסביבות עבודה</h3>
-
-<ul dir="rtl">
-<li><strong>פיתוח ממשקים</strong> · <span dir="ltr">JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS</span></li>
-<li><strong>צד שרת</strong> · <span dir="ltr">Node.js, Express, Python, Flask, Docker</span></li>
-<li><strong>תכנות מונחה עצמים</strong> · עבודה ב־Java וב־C#&lrm; עם מבני נתונים כמו רשימות מקושרות, תורים, מחסניות ועצים בינאריים.</li>
-<li><strong>פלטפורמות</strong> · אפליקציות Windows, יישומי PWA למכשירי iOS ו־iPadOS ואפליקציות לטלוויזיות Samsung עם Tizen.</li>
-</ul>
+**Testing & releases** · I use MSTest and NUnit for C# unit tests, Playwright for browser tests and GitHub Actions to verify Windows releases.
 
 </details>
-</div>
+
+<details>
+<summary><strong>Engineering notes &amp; tools</strong></summary>
+
+### Navigating with a TV remote
+
+The focus indicator moves as soon as the viewer presses a button, even while a stream is loading. The channel arrows stay in place when the title changes. A Playwright test measures the time between a key press and the next card receiving focus.
+
+### Recovering from a stalled stream
+
+The player prefers the highest available resolution. It gives a brief stall time to clear before switching to a backup source. When the viewer changes channels, it cancels pending requests for the previous stream.
+
+### Working with AI
+
+I use AI to review code, compare approaches and draft tests. For a slow interface, I look for unnecessary work in the input handler and measure the response time before and after each change.
+
+### Testing a release
+
+- **Business rules** · Verify that only an administrator or the customer who placed an order can cancel it.
+- **Interface** · Check keyboard and remote navigation, right-to-left layouts and touch targets.
+- **Windows** · Validate the data, package the app with PowerShell and confirm that the executable launches.
+
+### Languages & tools
+
+- **Frontend** · JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS
+- **Backend** · Node.js, Express, Python, Flask, Docker
+- **Computer science** · Object-oriented programming in Java and C#, linked lists, queues, stacks and binary trees
+- **Platforms** · Windows, iOS and iPadOS web apps, Samsung Tizen TV
+
+</details>
