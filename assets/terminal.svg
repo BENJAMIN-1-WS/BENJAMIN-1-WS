@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="314" viewBox="0 0 1000 314" role="img" aria-labelledby="title description">
+  <title id="title">Software development</title>
+  <desc id="description">A vintage terminal types commands for web, media, bots and testing. React, TypeScript, HLS, Samsung Tizen, Python, Node.js, C# and Playwright.</desc>
+  <defs>
+    <linearGradient id="shell" x2="0" y2="1">
+      <stop stop-color="#2a3034"/><stop offset=".2" stop-color="#1b2024"/><stop offset="1" stop-color="#13171a"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".43" cy=".45" r=".75">
+      <stop stop-color="#0e241c"/><stop offset="1" stop-color="#040c0a"/>
+    </radialGradient>
+    <pattern id="scan" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#020604" opacity=".22"/>
+    </pattern>
+    <pattern id="vents" width="10" height="18" patternUnits="userSpaceOnUse" patternTransform="skewX(-15)">
+      <rect width="5" height="18" fill="#0d1114"/>
+    </pattern>
+    <pattern id="keys" width="14" height="7" patternUnits="userSpaceOnUse">
+      <path d="M1 1h11v4H1z" fill="#80dca8"/>
+    </pattern>
+    <radialGradient id="led">
+      <stop stop-color="#77ffac" stop-opacity=".52"/><stop offset="1" stop-color="#77ffac" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .slot, .head { opacity: 0 }
+    .web { opacity: 1 }
+    @keyframes cycle {
+      0%, 23% { opacity: 1 }
+      24.8%, 100% { opacity: 0 }
+    }
+    @keyframes typing {
+      0%, 2% { transform: scaleX(0); animation-timing-function: steps(var(--keys), end) }
+      10%, 100% { transform: scaleX(1) }
+    }
+    @keyframes follow {
+      0%, 2% { transform: translateX(0); animation-timing-function: steps(var(--keys), end) }
+      10%, 100% { transform: translateX(var(--end)) }
+    }
+    @keyframes enter {
+      0%, 11.49% { opacity: 1 }
+      11.5%, 100% { opacity: 0 }
+    }
+    @keyframes output {
+      0%, 11.5% { opacity: 0 }
+      12.5%, 100% { opacity: 1 }
+    }
+    @keyframes ready {
+      0%, 52% { opacity: 0 }
+      56%, 92% { opacity: 1 }
+      99.2%, 100% { opacity: 0 }
+    }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .slot { animation: cycle 18s linear var(--delay) infinite }
+      .reveal { animation: typing 18s linear var(--delay) infinite }
+      .head { animation: follow 18s linear var(--delay) infinite, enter 18s linear var(--delay) infinite }
+      .output { animation: output 18s linear var(--delay) infinite }
+      .ready { animation: ready 4.5s linear infinite }
+      .cursor { animation: blink 1s steps(1, end) infinite }
+    }
+  </style>
+  <rect x="1" y="1" width="998" height="312" rx="18" fill="url(#shell)" stroke="#41484d" stroke-width="2"/>
+  <g transform="translate(36 19)">
+    <path fill="#f46c64" d="M0 0h6v17H0z"/>
+    <path fill="#78f5b1" d="M10 0h6v17h-6z"/>
+    <path fill="#79aaff" d="M20 0h6v17h-6z"/>
+    <text x="43" y="16" font-family="Consolas, 'Courier New', monospace" font-size="21" font-weight="bold" fill="#d1d7db" letter-spacing="2.4">SOFTWARE DEVELOPMENT</text>
+  </g>
+  <rect x="795" y="20" width="124" height="15" rx="2" fill="url(#vents)"/>
+  <circle cx="951" cy="27" r="17" fill="url(#led)"/>
+  <circle cx="951" cy="27" r="5" fill="#8bffc1"/>
+  <rect x="19" y="54" width="962" height="241" rx="12" fill="url(#glass)" stroke="#080b0e" stroke-width="5"/>
+  <path d="M36 295H964" stroke="#4d5658" stroke-width="1.4"/>
+  <g transform="translate(57 125)" font-family="'Courier New', 'Liberation Mono', monospace" font-size="42" fill="#79f7b4">
+    <text textLength="175" lengthAdjust="spacingAndGlyphs">C:\DEV&gt;</text>
+      <g class="slot web" style="--delay:0s;--end:300px;--keys:12">
+        <clipPath id="cut-web"><rect class="reveal" x="0" y="-42" width="300" height="54"/></clipPath>
+        <g transform="translate(200 0)">
+          <text clip-path="url(#cut-web)" textLength="300" lengthAdjust="spacingAndGlyphs">type web.txt</text>
+          <rect class="head" y="-32" width="21" height="38" fill="#8bffc1"/>
+        </g>
+        <text class="output" y="64" fill="#c2ffda" font-weight="bold">React + TypeScript</text>
+      </g>
+      <g class="slot media" style="--delay:-13.5s;--end:350px;--keys:14">
+        <clipPath id="cut-media"><rect class="reveal" x="0" y="-42" width="350" height="54"/></clipPath>
+        <g transform="translate(200 0)">
+          <text clip-path="url(#cut-media)" textLength="350" lengthAdjust="spacingAndGlyphs">type media.txt</text>
+          <rect class="head" y="-32" width="21" height="38" fill="#8bffc1"/>
+        </g>
+        <text class="output" y="64" fill="#c2ffda" font-weight="bold">HLS + Samsung Tizen</text>
+      </g>
+      <g class="slot bots" style="--delay:-9s;--end:325px;--keys:13">
+        <clipPath id="cut-bots"><rect class="reveal" x="0" y="-42" width="325" height="54"/></clipPath>
+        <g transform="translate(200 0)">
+          <text clip-path="url(#cut-bots)" textLength="325" lengthAdjust="spacingAndGlyphs">type bots.txt</text>
+          <rect class="head" y="-32" width="21" height="38" fill="#8bffc1"/>
+        </g>
+        <text class="output" y="64" fill="#c2ffda" font-weight="bold">Python + Node.js</text>
+      </g>
+      <g class="slot qa" style="--delay:-4.5s;--end:275px;--keys:11">
+        <clipPath id="cut-qa"><rect class="reveal" x="0" y="-42" width="275" height="54"/></clipPath>
+        <g transform="translate(200 0)">
+          <text clip-path="url(#cut-qa)" textLength="275" lengthAdjust="spacingAndGlyphs">type qa.txt</text>
+          <rect class="head" y="-32" width="21" height="38" fill="#8bffc1"/>
+        </g>
+        <text class="output" y="64" fill="#c2ffda" font-weight="bold">C# + Playwright</text>
+      </g>
+    <g class="ready" transform="translate(0 128)">
+      <text textLength="175" lengthAdjust="spacingAndGlyphs">C:\DEV&gt;</text>
+      <rect class="cursor" x="200" y="-32" width="21" height="38"/>
+    </g>
+  </g>
+  <!-- Pixel outlines of the display, hinges, keyboard and palm rest. -->
+  <g transform="translate(691 78)">
+    <path fill="#06130e" stroke="#9df5bc" stroke-width="4" d="M22 2h178v4h4v116H18V6h4Z"/>
+    <path fill="#113628" stroke="#4ea978" stroke-width="3" d="M31 14h160v94H31z"/>
+    <path fill="none" stroke="#9df5bc" stroke-width="7" d="m80 44 17 16-17 16"/>
+    <path class="cursor" fill="#9df5bc" d="M107 72h31v7h-31Z"/>
+    <path fill="#86dfa4" d="M32 120h21v9H32z M169 120h21v9h-21z"/>
+    <path fill="#0b211a" stroke="#9df5bc" stroke-width="4" stroke-linejoin="round" d="M18 129h186l23 48v9h-5v4H0v-4h-5v-9Z"/>
+    <path fill="url(#keys)" d="M28 134h166l11 25H17z"/>
+    <path fill="#ff625c" stroke="#10251b" stroke-width="2" d="M105 142h10v10h-10Z"/>
+    <path fill="#7dc69a" d="M79 164h30v5H79z M113 164h30v5h-30z"/>
+    <path stroke="#65af82" stroke-width="3" d="M-5 178h232 M89 185h44"/>
+    <path stroke="#9df5bc" stroke-width="3" d="M187 184h6m4 0h6"/>
+  </g>
+  <rect x="22" y="57" width="956" height="235" rx="10" fill="url(#scan)"/>
+</svg>

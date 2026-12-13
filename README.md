@@ -1,35 +1,46 @@
-![Web, media and automation](assets/spectrum.svg)
+![מסוף רטרו שמציג כלי פיתוח לממשקי Web, מדיה, אוטומציה ובדיקות](assets/terminal.svg)
 
-**Web interfaces** · Responsive layouts and right-to-left navigation with React, TypeScript and JavaScript. Input ranges from a touchscreen to a four-way TV remote.
+<div dir="rtl">
 
-**Audio & video** · Live HLS streaming, quality selection and local recording. In the browser, multitrack audio with shared playback controls and independent muting.
+<p dir="rtl"><strong>פיתוח Full Stack</strong> · בניית ממשקים ב־React וב־TypeScript ושירותי צד שרת ב־Node.js וב־Python. התאמת הממשק לעברית, למסכי מגע, למקלדת ולשלט.</p>
 
-**Automation** · Node.js bots for messaging and approval workflows. Python scripts that turn web pages and XML feeds into structured data.
+<p dir="rtl"><strong>וידאו ואודיו</strong> · פיתוח נגנים לשידורי HLS, בחירת איכות והתאוששות מהפרעות בשידור. עבודה עם ערוצי שמע מסונכרנים ושליטה נפרדת בכל ערוץ.</p>
 
-**Testing & delivery** · C# unit tests with MSTest and NUnit, browser tests with Playwright and Windows builds verified by GitHub Actions.
+<p dir="rtl"><strong>אוטומציה ועיבוד נתונים</strong> · בניית בוטים לניהול בקשות ואישורים, איסוף מידע מאתרי אינטרנט ועיבוד נתונים בפורמטים JSON ו־XML.</p>
 
-<details>
-<summary><strong>Engineering details and tools</strong></summary>
+<p dir="rtl"><strong>בדיקות והפצה</strong> · כתיבת בדיקות יחידה ב־C#&lrm; עם MSTest ו־NUnit, בדיקות דפדפן עם Playwright ובדיקת גרסאות Windows באמצעות GitHub Actions.</p>
 
-### How fast does navigation feel?
+<details dir="rtl">
+<summary><strong>דוגמאות מהפיתוח וכלים נוספים</strong></summary>
 
-A new stream can take seconds to load. The first keypress should still move the selection immediately. Keeping the controls in place as titles change makes repeated channel switches predictable. Playwright can measure the delay between a keypress and a visible focus change.
+<h3 dir="rtl">איך שומרים על ניווט מהיר עם שלט?</h3>
 
-### When should playback switch sources?
+<p dir="rtl">טעינת שידור יכולה להימשך כמה שניות. הסימון על המסך עובר לערוץ שנבחר כבר בלחיצה הראשונה, וכפתורי הניווט נשארים במקום גם כשאורך הכותרת משתנה. בדיקת Playwright מודדת את הזמן מהלחיצה ועד למעבר המיקוד לכרטיס הבא.</p>
 
-Start with the highest available resolution. Give a brief stall time to recover before falling back to another source. If the viewer changes channels again, cancel outstanding requests so the previous stream stops competing for bandwidth.
+<h3 dir="rtl">מתי כדאי לעבור למקור גיבוי?</h3>
 
-### What gets tested?
+<p dir="rtl">הנגן נותן עדיפות למקור שמציע את הרזולוציה הגבוהה ביותר. בהפרעה קצרה הוא נותן לשידור הזדמנות להתאושש לפני המעבר לגיבוי. אם הצופה כבר עבר לערוץ אחר, הנגן מבטל את הבקשות הקודמות כדי לפנות רוחב פס.</p>
 
-- **Business rules** · Run the same scenarios in MSTest and NUnit to check who can cancel a reservation and who should be denied.
-- **Browser behavior** · Check keyboard navigation, focus movement and layouts at different screen sizes.
-- **Release builds** · Validate the data, package the Windows executable with PowerShell and run a startup check on the finished build.
+<h3 dir="rtl">איך משתלבים כלי AI בפיתוח?</h3>
 
-### More of the toolkit
+<p dir="rtl">כלי AI מסייעים בניתוח קוד, בהשוואת פתרונות ובכתיבת בדיקות. למשל, כשמעבר בין כרטיסים מרגיש איטי, אפשר להיעזר בהם כדי לזהות פעולות מיותרות ואז למדוד את זמן התגובה לפני השינוי ואחריו.</p>
 
-- **UI** · HTML, CSS, Tailwind CSS and progressive web apps
-- **Services** · Express, Flask and local development with Docker
-- **Platforms** · Windows, web apps on iOS and iPadOS, Samsung Tizen
-- **Core programming** · Object-oriented design in Java and C#, linked lists, queues, stacks and binary trees
+<h3 dir="rtl">מה בודקים לפני הפצה?</h3>
+
+<ul dir="rtl">
+<li><strong>כללים עסקיים</strong> · למשל, בדיקה שמי שביצע הזמנה ומנהל המערכת יכולים לבטל אותה, ושמשתמש אחר מקבל סירוב.</li>
+<li><strong>ממשק</strong> · מעבר בין כרטיסים במקלדת, מיקום המיקוד והתאמת התצוגה לגדלים שונים של מסכים.</li>
+<li><strong>גרסת Windows</strong> · אימות נתונים, אריזת האפליקציה באמצעות PowerShell ובדיקת הפעלה של קובץ ה־EXE שנוצר.</li>
+</ul>
+
+<h3 dir="rtl">שפות, כלים וסביבות עבודה</h3>
+
+<ul dir="rtl">
+<li><strong>פיתוח ממשקים</strong> · <span dir="ltr">JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS</span></li>
+<li><strong>צד שרת</strong> · <span dir="ltr">Node.js, Express, Python, Flask, Docker</span></li>
+<li><strong>תכנות מונחה עצמים</strong> · עבודה ב־Java וב־C#&lrm; עם מבני נתונים כמו רשימות מקושרות, תורים, מחסניות ועצים בינאריים.</li>
+<li><strong>פלטפורמות</strong> · אפליקציות Windows, יישומי PWA למכשירי iOS ו־iPadOS ואפליקציות לטלוויזיות Samsung עם Tizen.</li>
+</ul>
 
 </details>
+</div>
